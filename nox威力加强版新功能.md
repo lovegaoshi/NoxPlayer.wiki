@@ -27,3 +27,7 @@
 ## 简易移动端适配：
 
 ![imgur](https://github.com/lovegaoshi/azusa-player/blob/nox-player/public/img/userguide/mobilePort.PNG?raw=true)
+
+## 浏览器已登录b号时可以点赞：
+
+![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/thumbsUp.PNG)
