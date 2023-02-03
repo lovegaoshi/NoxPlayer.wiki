@@ -8,7 +8,7 @@
 
 ![imgur](https://github.com/lovegaoshi/azusa-player/blob/nox-player/public/img/userguide/URLsearch.PNG?raw=true)
 
-为了避免b站封ip，合集搜索未使用多线程导致超大合集会很慢。因此在“搜索歌曲”栏的左边加了RSS按钮和更新按钮；RSS按钮可以填入视频列表的URL，更新按钮可以加入合集里新加入的歌，跳过已经有的歌，更新速度快。
+按自定义的合集/收藏夹链接，手动和自动更新歌单
 
 ![imgur](https://github.com/lovegaoshi/azusa-player/blob/nox-player/public/img/userguide/songListAutoUpdate.png?raw=true)
 
@@ -31,3 +31,15 @@
 ## 浏览器已登录b号时可以点赞：
 
 ![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/thumbsUp.PNG)
+
+## 长按拖动歌单名重新排序：
+
+![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/click-hold-reorder.PNG)
+
+## b站全站搜索：
+
+![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/bili-site-search.PNG)
+
+## 私有云、Dropbox同步歌单：
+
+![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/cloudsync.PNG)
