@@ -8,7 +8,7 @@
 
 ![imgur](https://github.com/lovegaoshi/azusa-player/blob/nox-player/public/img/userguide/URLsearch.PNG?raw=true)
 
-按自定义的合集/收藏夹链接，手动和自动更新歌单
+## 按自定义的合集/收藏夹链接，手动和自动更新歌单
 
 ![imgur](https://github.com/lovegaoshi/azusa-player/blob/nox-player/public/img/userguide/songListAutoUpdate.png?raw=true)
 
