@@ -4,7 +4,7 @@
 
 
 ## 视频列表订阅：
-支持bvid搜索栏搜索b站的[视频列表](https://space.bilibili.com/5053504/channel/seriesdetail?sid=2701998)和[合集](https://space.bilibili.com/287837/channel/collectiondetail?sid=793137)：
+支持bvid搜索栏搜索b站的[视频列表](https://space.bilibili.com/5053504/channel/seriesdetail?sid=2701998)和[合集](https://space.bilibili.com/287837/channel/collectiondetail?sid=793137)，[用户主页](https://space.bilibili.com/3493085134719196/video)：
 
 ![imgur](https://github.com/lovegaoshi/azusa-player/blob/nox-player/public/img/userguide/URLsearch.PNG?raw=true)
 
