@@ -45,3 +45,8 @@
 ![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/cloudsync.PNG)
 
 私有云API设置参考[在这里](https://github.com/lovegaoshi/fastapi-fileserv)。
+
+## 右键菜单里奇妙的小功能
+
+![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/menu1.PNG)
+![imgur](https://raw.githubusercontent.com/lovegaoshi/azusa-player/nox-player/public/img/userguide/menu2.PNG)
