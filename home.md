@@ -1,5 +1,8 @@
 # 欢迎使用 电闹播放器！
-电闹播放器是一个b站第三方播放器。他是修改自[电梓播放器](https://github.com/kenmingwang/azusa-player)的（因为我不是小孩梓，我是鸮枭乐）。相比原版，电闹播放器附加了一些功能，[点这里查看](https://github.com/lovegaoshi/azusa-player/wiki/nox%E5%A8%81%E5%8A%9B%E5%8A%A0%E5%BC%BA%E7%89%88%E6%96%B0%E5%8A%9F%E8%83%BD)。<p>
+电闹播放器是一个b站第三方播放器。他的功能是将b站视频转为音频播放，节省流量；并带有媒体库管理功能，弥补b站视频分p混乱、搜索功能孱弱、没有随机播放等缺点。
+
+他是修改自[电梓播放器](https://github.com/kenmingwang/azusa-player)的。相比原版，电闹播放器附加了一些功能，[点这里查看](https://github.com/lovegaoshi/azusa-player/wiki/nox%E5%A8%81%E5%8A%9B%E5%8A%A0%E5%BC%BA%E7%89%88%E6%96%B0%E5%8A%9F%E8%83%BD)。电闹播放器的主要特色是换皮，以及媒体库管理自动化。
+
 关注[生草精灵诺莺Nox的直播间 282208](https://live.bilibili.com/282208?broadcast_type=0&is_room_feed=1)。
 ## 简单的上手使用介绍！
 电闹播放器在[edge商店](https://microsoftedge.microsoft.com/addons/detail/%E7%94%B5%E9%97%B9%E6%92%AD%E6%94%BE%E5%99%A8/jlhdkgcfcdabihmdkhdjlcppdlnlfogp)可以找到。<p>
