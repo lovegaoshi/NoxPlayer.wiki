@@ -14,13 +14,17 @@ For a better experience, while using our Service, I may require you to provide u
 
 The app does use third-party services that may collect information used to identify you.
 
-Link to the privacy policy of third-party service providers used by the app
+Link to the privacy policy of third-party service providers used by the app:
 
 [Google Play Services](https://www.google.com/policies/privacy/)
 
+[Sentry](https://sentry.io/privacy/)
+
 ## Log Data
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I may collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics. Please note as of writing, APM only collects, but does not send any application error data in any way.
+I want to inform you that whenever you use my Service, in a case of an error in the app I may collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics. 
+
+As of writing, the newest version of APM uses Sentry to collect and upload crash data. You may review Sentry's privacy policy [here](https://sentry.io/privacy/). You may opt out of sentry by using a custom build of APM and removing `Sentry.init` in `App.tsx`.
 
 ## Cookies
 
@@ -54,7 +58,7 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2024-01-03
+This policy is effective as of 2024-03-06
 
 ## Contact Us
 
